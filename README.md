@@ -27,7 +27,7 @@ I'm a **Software Engineer** who works on business applications, developer toolin
 - **[Atelier Maître](https://github.com/EagleFox31/atelier2026)** — workshop-management software: work orders, planning, inventory, billing and reporting.
 - **[Yaro FleetOS](https://github.com/EagleFox31/fleet-management-and-erp)** — fleet and maintenance workflows integrated with business operations.
 - **[AgenFetch Desktop](https://github.com/EagleFox31/agenfetch-desktop)** — Windows-first media utility and packaged desktop delivery.
-- **[XEPTION Network](https://github.com/EagleFox31/xeption237)** — commerce operations including inventory, payments and after-sales processes.
+- **[XEPTION Network](https://github.com/EagleFox31/xeption-ecommerce-erp)** — commerce operations including inventory, payments and after-sales processes.
 - **[Trigenys Insight](https://github.com/EagleFox31/Trigenys-Insight)** — bilingual publication and editorial CMS with controlled automation.
 
 Each linked project maintains its own scope and maturity. Inclusion here is not a claim that every integration is deployed or publicly licensed.
